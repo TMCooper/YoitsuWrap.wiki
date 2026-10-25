@@ -18,8 +18,8 @@ config = Config.create_config(
 Sécurité : Si une source est injoignable au lancement, une exception réseau est levée pour l'identifier immédiatement[cite: 3].
 
 ## Propriétés de l'objet Config
-`BASE_URL` : URL de base (ex: `"http://127.0.0.1"`)
-`PORT` : Port de l'API (ex: `5000`)
-`PATH` : Dossier racine configuré
-`API_LINK` : URL complète construite (ex: `"http://127.0.0.1:5000/api"`)
-`SOURCE` : Nom de la source active (`"ANIMESAMA"` / `"VOIRANIME"`)
+- `BASE_URL` : URL de base (ex: `"http://127.0.0.1"`)
+- `PORT` : Port de l'API (ex: `5000`)
+- `PATH` : Dossier racine configuré
+- `API_LINK` : URL complète construite (ex: `"http://127.0.0.1:5000/api"`)
+- `SOURCE` : Nom de la source active (`"ANIMESAMA"` / `"VOIRANIME"`)
