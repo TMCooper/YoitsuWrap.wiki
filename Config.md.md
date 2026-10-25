@@ -8,7 +8,7 @@ La classe `Config` gère l'initialisation, la vérification de santé (`/status`
 from YoitsuWrap.Config import Config
 
 config = Config.create_config(
-    urls=["[http://127.0.0.1](http://127.0.0.1)"],                             # URL(s) de base des APIs[cite: 3]
+    urls=["[http://127.0.0.1](http://127.0.0.1)"],         # URL(s) de base des APIs[cite: 3]
     ports=[5000, 8000],                                    # Ports respectifs (AnimeSama & VoirAnime)[cite: 3]
     path=r"C:\Users\vous\Telechargements",                 # Dossier racine de destination[cite: 3]
     sources=["ANIMESAMA", "VOIRANIME"]                     # Identifiants des sources[cite: 3]
